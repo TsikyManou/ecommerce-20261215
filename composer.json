@@ -1,0 +1,18 @@
+{
+    "name": "tsiky/ecommerce",
+    "description": "Boutique e-commerce avec FlightPHP",
+    "autoload": {
+        "psr-4": {
+            "Tsiky\\Ecommerce\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "TsikyManou",
+            "email": "manovontsoatsiky09@gmail.com"
+        }
+    ],
+    "require": {
+        "flightphp/core": "^3.19"
+    }
+}
